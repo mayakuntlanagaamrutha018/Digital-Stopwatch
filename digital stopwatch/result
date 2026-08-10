@@ -1,0 +1,4 @@
+START → Stopwatch counts
+STOP  → Stopwatch pauses
+START → Stopwatch continues
+RESET → Stopwatch returns to 00
